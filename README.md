@@ -8,4 +8,4 @@ Interested in systems: how they fail, and how to keep them from failing. Going d
 
 ---
 
-<sub>quickshell dev · linux tinkerer · security-curious</sub>
+<sub>quickshell dev · linux tinkerer · python enthusiast · ctf-curious</sub>
