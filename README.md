@@ -1,16 +1,28 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**THeL3csO/THeL3csO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### thel3cso
 
-Here are some ideas to get you started:
+*building quietly, breaking things on purpose*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+**currently**
+- exploring how systems fail — and how to stop them from failing
+- shaping Python into something more than syntax
+- running Linux like it owes me something
+
+**stack**
+
+`Python` `SQL` `C++` `Linux` `Docker` `Vim`
+
+**reading list**
+- offensive security, one CTF at a time
+- the space between "it works" and "it's secure"
+
+---
+
+<div align="center">
+<sub>not everything here is public yet.</sub>
+</div>
